@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna tema terang. Versi gelap ada di values-night/colors.xml -->
+    <color name="fp_bg">#F3F7F6</color>
+    <color name="fp_card">#FFFFFF</color>
+    <color name="fp_card_stroke">#E7EEEC</color>
+    <color name="fp_nav">#FFFFFF</color>
+    <color name="fp_text">#0F172A</color>
+    <color name="fp_text_secondary">#334155</color>
+    <color name="fp_muted">#64748B</color>
+    <color name="fp_input_bg">#FFFFFF</color>
+    <color name="fp_input_stroke">#DCE7E3</color>
+    <color name="fp_grid">#E2E8F0</color>
+    <color name="fp_ring_track">#E2E8F0</color>
+    <color name="fp_map_btn_stroke">#D5E3DF</color>
+    <color name="fp_avatar_bg">#E7EEEC</color>
+</resources>

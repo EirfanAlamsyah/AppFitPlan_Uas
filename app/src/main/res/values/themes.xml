@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.JadwalOlahraga" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#0B8F75</item>
+        <item name="colorPrimaryDark">#08715D</item>
+        <item name="colorAccent">#F59E0B</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/fp_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/fp_bg</item>
+        <item name="android:navigationBarColor">@color/fp_nav</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fp_bg">#0E1513</color>
+    <color name="fp_card">#18211F</color>
+    <color name="fp_card_stroke">#2A3935</color>
+    <color name="fp_nav">#141C1A</color>
+    <color name="fp_text">#E8EFED</color>
+    <color name="fp_text_secondary">#CBD5D1</color>
+    <color name="fp_muted">#94A3A0</color>
+    <color name="fp_input_bg">#1F2A27</color>
+    <color name="fp_input_stroke">#35463F</color>
+    <color name="fp_grid">#2A3935</color>
+    <color name="fp_ring_track">#2A3935</color>
+    <color name="fp_map_btn_stroke">#35463F</color>
+    <color name="fp_avatar_bg">#2A3935</color>
+</resources>

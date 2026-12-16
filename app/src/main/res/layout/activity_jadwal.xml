@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="18dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Atur rutinitas sehatmu" android:textColor="@color/fp_text"
+            android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:layout_marginBottom="14dp"
+            android:text="Susun jadwal, tentukan target, lalu pantau konsistensimu."
+            android:textColor="@color/fp_muted" android:textSize="14sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp" android:background="@color/fp_card">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Program siap pakai" android:textColor="@color/fp_text" android:textStyle="bold" android:textSize="16sp" />
+            <Spinner android:id="@+id/spinnerProgram" android:layout_width="match_parent"
+                android:layout_height="48dp" android:layout_marginTop="6dp" />
+            <Button android:id="@+id/btnTerapkan" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Terapkan Program" android:textAllCaps="false" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvRingkasan" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Daftar Jadwal" android:textColor="@color/fp_text" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Target sesi per minggu"
+            android:textColor="@color/fp_text_secondary" android:textStyle="bold" />
+        <EditText android:id="@+id/etTarget" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Contoh: 4" android:inputType="number" />
+        <TextView android:id="@+id/tvTarget" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Target mingguan: 0 / 3 sesi"
+            android:textColor="@color/fp_muted" />
+        <ProgressBar android:id="@+id/pbMingguan" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="6dp" />
+        <LinearLayout android:id="@+id/containerJadwal" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp" />
+        <Button android:id="@+id/btnResetCentang" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Mulai Minggu Baru" android:textAllCaps="false" />
+        <Button android:id="@+id/btnHapusSemua" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Hapus Semua Jadwal" android:textAllCaps="false" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Tambah jadwal manual"
+            android:textColor="@color/fp_text" android:textSize="18sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etNamaLatihan" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Nama latihan, misalnya Lari Pagi"
+            android:inputType="textCapSentences" />
+        <Spinner android:id="@+id/spinnerHari" android:layout_width="match_parent" android:layout_height="48dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/etJam" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="6dp" android:hint="Jam (06:30)" android:inputType="time" />
+            <EditText android:id="@+id/etDurasi" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="6dp" android:hint="Durasi (menit)" android:inputType="number" />
+        </LinearLayout>
+        <CheckBox android:id="@+id/cbIngatkan" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:checked="true" android:text="Aktifkan pengingat" />
+        <Button android:id="@+id/btnSimpan" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Simpan Jadwal" android:textAllCaps="false" />
+</LinearLayout>
